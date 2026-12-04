@@ -1,1 +1,47 @@
 /* место для вашего кода */
+
+.header {
+	padding: 92px 50px 96px;
+}
+
+.cover {
+	padding: 165px 50px 50px;
+	background: linear-gradient(rgba(0, 0, 0, 0.60),rgba(0, 0, 0, 0.60)), url("../images/cover.jpg") center;
+}
+
+.lots {
+	padding: 0;
+}
+
+.about {
+	padding: 35px 0 0 47px;
+}
+
+.footer {
+	padding: 0 50px 82px;
+}
+
+.paul {
+	background: linear-gradient(rgba(0, 0, 0, 0.60),rgba(0, 0, 0, 0.60)), url("../images/card-lot-01.jpg") center;
+}
+.james {
+	background: linear-gradient(rgba(0, 0, 0, 0.60),rgba(0, 0, 0, 0.60)), url("../images/card-lot-02.jpg") center;
+}
+.kandinsky {
+	background: linear-gradient(rgba(0, 0, 0, 0.60),rgba(0, 0, 0, 0.60)), url("../images/card-lot-03.jpg") center;
+}
+
+.logo-bg {
+	width: 240px;
+	height: 240px;
+	border-radius: 120px;
+	background: black;
+	display: flex;
+	justify-content:center;
+	align-items: center;
+}
+
+.logo-bg > img {
+	width: 148px;
+	height: 114px;
+}
