@@ -1,7 +1,37 @@
 /* место для вашего кода */
 
 .header {
-	padding: 92px 50px 96px;
+	padding: 86px 50px 89px;
+	display: grid;
+	grid-template-columns: 1fr min-content 1fr;
+	align-items: center;
+}
+
+.header__logo {
+	width: 148px;
+}
+
+.header__links-list {
+	display: flex;
+	gap: 20px;
+	list-style: circle;
+}
+
+.header__links-list-item {
+	text-decoration: underline;
+}
+
+.header__links-list-item:first-child {
+	list-style: none;
+	text-decoration: none;
+}
+
+.header__address {
+	max-width: 240px;
+	justify-self: end;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
 }
 
 .cover {
