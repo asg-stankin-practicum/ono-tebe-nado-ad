@@ -24,7 +24,7 @@
 		<a class="header__logo">
 			<img src="images/logo-black.svg" alt="Логотип">
 		</a>
-		<address class="header__address">
+		<address class="header__address address">
 			<a href="tel:+99995555555">+9 999 555 5555</a>
 			<a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
 			<span>наб. Принсенграхт 263-265, Амстердам </span>
@@ -121,25 +121,23 @@
 	</main>
 
 	<footer class="footer">
-		<address>
-			+9 999 555 5555
-			info@sobaka.ge
-			наб. Принсенграхт 263-265, Амстердам
+		<address class="address">
+			<a href="tel:+99995555555">+9 999 555 5555</a>
+			<a href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+			<span>наб. Принсенграхт 263-265, Амстердам </span>
 		</address>
-		<menu>
-			<ul>
-				<li><a>главная</a></li>
-				<li><a>посмотреть лоты</a></li>
-				<li><a>об аукционе</a></li>
+		<nav class="footer__menu">
+			<ul class="footer__menu-list">
+				<li class="footer__menu-list-item"><a>главная</a></li>
+				<li class="footer__menu-list-item"><a>посмотреть лоты</a></li>
+				<li class="footer__menu-list-item"><a>об аукционе</a></li>
 			</ul>
-		</menu>
-		<div>
-			<ul>
-				<li><a><img src="images\yt.svg" /></a></li>
-				<li><a><img src="images\vk.svg" /></a></li>
-				<li><a><img src="images\pinterest.svg" /></a></li>
+		</nav>
+			<ul class="footer__social-list">
+				<li class="footer__social-list-item"><a><img class="footer__social-icon" src="images\yt.svg" /></a></li>
+				<li class="footer__social-list-item"><a><img class="footer__social-icon" src="images\vk.svg" /></a></li>
+				<li class="footer__social-list-item"><a><img class="footer__social-icon" src="images\pinterest.svg" /></a></li>
 			</ul>
-		</div>
 	</footer>
 
 </body>
