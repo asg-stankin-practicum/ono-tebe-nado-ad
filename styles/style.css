@@ -23,7 +23,7 @@
 	text-decoration: underline;
 }
 
-.header__links-list-item:first-child {
+.header__link_active {
 	list-style: none;
 	text-decoration: none;
 }
@@ -63,7 +63,7 @@
 	margin-bottom: 106px;
 }
 
-.aligned-text:first-child {
+.aligned-text_left {
 	align-self: start;
 }
 
