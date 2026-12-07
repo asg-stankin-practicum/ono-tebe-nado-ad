@@ -79,7 +79,7 @@
 
 .cover__description-text {
 	font-size: 24px;
-	word-spacing: .4em;
+	word-spacing: .45em;
 }
 
 .bet-button {
@@ -248,4 +248,3 @@
 .footer__menu-link_active {
 	text-decoration: none;
 }
-
