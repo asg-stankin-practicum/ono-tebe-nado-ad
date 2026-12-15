@@ -67,7 +67,7 @@
 	align-self: start;
 }
 
-.aligned-text:last-child {
+.aligned-text_right {
 	align-self: end;
 }
 
